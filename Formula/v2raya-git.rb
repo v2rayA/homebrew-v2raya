@@ -2,10 +2,10 @@ class V2rayaGit < Formula
     desc "Web client for its own Xray-based core, with transparent proxy"
     homepage "https://github.com/v2rayA/v2rayA"
     license "AGPL-3.0-only"
-    version "20261225.5bec4b0"
+    version "20261230.ad52ac9"
  
-    url "https://github.com/v2rayA/v2rayA/archive/5bec4b08c620b9934ab3ede07423a6d8d1ddce25.zip"
-    sha256 "FFD5747789631A726414CA0685C87F6D27602B7F22F0ADAFD5298B772FAE6C49"
+    url "https://github.com/v2rayA/v2rayA/archive/ad52ac95dd86d8bebf8b41f247f844908b7394fc.zip"
+    sha256 "A648395582AE091A9531AD866EE51C82455345348EE56127693F1157FFABCA5E"
 
     depends_on "go" => :build
     depends_on "node" => :build
