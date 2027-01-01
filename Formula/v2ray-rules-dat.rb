@@ -2,13 +2,13 @@ class V2rayRulesDat < Formula
     desc "Enhanced V2Ray rules dat files"
     homepage "https://github.com/loyalsoldier/v2ray-rules-dat"
     license "GPL-3.0-only"
-    version "202612302203"
+    version "202612312203"
 
-    $v2rayRulesDat_version = "202612302203"
-    $url_geosite = "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612302203/geosite.dat"
-    $sha_geosite = "e54bde4aa4815a0c31c1ce3d56b2c7a4d92bc91fe11156c61d99b644db9f6322"
-    $url_geoip = "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612302203/geoip.dat"
-    $sha_geoip = "ee2eef2e340ee28729eb2a81929e20fc4662a98151f893f1a04bf4b275606ffc"
+    $v2rayRulesDat_version = "202612312203"
+    $url_geosite = "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612312203/geosite.dat"
+    $sha_geosite = "908330c5c5a0febb2049a21e38399638171241d2f8ddd8b8b71f42acad227243"
+    $url_geoip = "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612312203/geoip.dat"
+    $sha_geoip = "3886f20a9b8bc0f3e0eddac56b400f6d2a8ea1b31a2537d59e9872ae7826070d"
 
     url $url_geosite
     sha256 $sha_geosite
